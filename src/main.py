@@ -16,7 +16,7 @@ from src.analytics import (
 )
 from src.data_utils import export_to_zip, import_from_zip, backup_database
 from src.logger_setup import logger
-
+# Feature branch demonstration
 # Инициализация БД при старте
 init_db()
 
