@@ -1,0 +1,26 @@
+# БД и бэкапы
+*.sqlite
+backups/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Логи
+app.log
+
+# Конфиденциальные данные
+.env
+
+# Файлы IDE
+.idea/
+.vscode/
+*.iml
+__pycache__/
+*.pyc
+
+# ZIP-архивы
+*.zip
+
+*.db
